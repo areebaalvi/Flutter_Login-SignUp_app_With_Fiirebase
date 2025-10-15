@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "822694185231",
+    "project_id": "loginapp-dcc0c",
+    "storage_bucket": "loginapp-dcc0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:822694185231:android:09d9e3efccd4aaac98167a",
+        "android_client_info": {
+          "package_name": "com.example.loginapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDT7mYOptunqzDAIW5nhrVkbMSEFjY831U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
